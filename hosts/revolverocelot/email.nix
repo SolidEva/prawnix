@@ -12,6 +12,19 @@ in
 {
   imports = [ nixos-mailserver ];
 
+  #TODO remove once nginx 1.30.7 or newer is in
+  nixpkgs.overlays = [
+    (_final: prev: {
+      nginxStable = prev.nginxStable.overrideAttrs (_: {
+        version = "1.30.7";
+        src = prev.fetchurl {
+          url = "https://nginx.org/download/nginx-1.30.7.tar.gz";
+          hash = "sha256-JWW1yDcFDpWPcPsPc8SOK8pFQq00n9NW9G+wxyYQvG4=";
+        };
+      });
+    })
+  ];
+
  # https://letsencrypt.org/repository/#let-s-encrypt-subscriber-agreement
   security.acme.acceptTerms = true;
 
