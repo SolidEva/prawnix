@@ -82,6 +82,16 @@
       "url": "https://github.com/SolidEva/nixos-pi-zero-2/archive/9005a43edafff1e7a0e8c2d59c5546c199af3f7c.tar.gz",
       "hash": "sha256-udGrTLXWswEmjOCn84tWJoTd2220KarrCOoHPbiw/W0="
     },
+    "nixos-wsl": {
+      "type": "GitHub",
+      "fetchType": "tarball",
+      "owner": "nix-community",
+      "repo": "nixos-wsl",
+      "branch": "main",
+      "revision": "05721a428830972f025a8575b1a19c418d422d1b",
+      "url": "https://github.com/nix-community/nixos-wsl/archive/05721a428830972f025a8575b1a19c418d422d1b.tar.gz",
+      "hash": "sha256-ncpk0eCCyhU7M7U/PGbtwb1PXqobksBBYbJJ13abV2g="
+    },
     "nixpkgs": {
       "type": "GitHub",
       "fetchType": "tarball",
@@ -109,9 +119,9 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-unstable",
-      "revision": "09063bd1f2b36fd9fd793c36dfade7bd40a93dfc",
-      "url": "https://github.com/NixOS/nixpkgs/archive/09063bd1f2b36fd9fd793c36dfade7bd40a93dfc.tar.gz",
-      "hash": "sha256-Mh0PUaIv4nFY+8wAGonaEh8iBzwsmdNlwjVHmFg1Biw="
+      "revision": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "url": "https://github.com/NixOS/nixpkgs/archive/c555305170f8bdcc9d420912c04cdf3d6d61d08c.tar.gz",
+      "hash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io="
     },
     "prawnix-secrets-decoyoctopus": {
       "type": "Git",

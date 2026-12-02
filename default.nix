@@ -41,6 +41,7 @@ in
     solidsnake = nixos sources.nixpkgs ./hosts/solidsnake;
     raiden = nixos sources.nixpkgs ./hosts/raiden;
     decoyoctopus = nixos sources.nixpkgs ./hosts/decoyoctopus;
+    liquidocelot = nixos sources.nixpkgs-unstable ./hosts/liquidocelot;
     liquidsnake-build = nixos sources.nixpkgs ./hosts/liquidsnake-build;
     revolverocelot = nixos sources.nixpkgs ./hosts/revolverocelot;
     rex = nixos sources.nixpkgs ./hosts/rex;

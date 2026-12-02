@@ -1,5 +1,5 @@
 # server platform specific configuration
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 
 {
 
@@ -8,4 +8,5 @@
   ];
 
   services.openssh.enable = true;
+  networking.wireless.enable = lib.mkForce false;
 }
