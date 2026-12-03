@@ -1,6 +1,8 @@
 # general applications
-{ pkgs, user, ... }:
-
+{ pkgs, user, sources, ... }:
+let
+  sodabox = pkgs.callPackage "${sources.sodabox}/nix/package.nix" {};
+in
 {
   imports =
   [
@@ -50,6 +52,7 @@
     vorta
     wireshark
     yt-dlp
+    sodabox
   ];
 
   users.users.${user}.extraGroups = ["adbusers" "kvm"]; # for android dev

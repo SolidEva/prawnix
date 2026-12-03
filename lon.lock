@@ -183,6 +183,16 @@
       "lastModified": 1791398308,
       "submodules": false
     },
+    "sodabox": {
+      "type": "GitHub",
+      "fetchType": "tarball",
+      "owner": "mguentner",
+      "repo": "sodabox",
+      "branch": "main",
+      "revision": "8fc9963b21687fd2ea24e092fcbd40276e0dd39b",
+      "url": "https://github.com/mguentner/sodabox/archive/8fc9963b21687fd2ea24e092fcbd40276e0dd39b.tar.gz",
+      "hash": "sha256-2U+gfZVWrQFX20mlHuE4gBES3rIpdmM6/ptgO29bVIE="
+    },
     "sops-nix": {
       "type": "GitHub",
       "fetchType": "tarball",
