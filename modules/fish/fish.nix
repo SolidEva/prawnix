@@ -13,6 +13,8 @@
         set -g hydro_symbol_start "$(set_color -o normal)$(prompt_hostname)$(set_color --reset):"
       '';
     shellAbbrs = {
+      nef = ''ne fleeting "'';
+      net = ''ne task "'';
       nes = "ne --subdir shared";
       new = ''ne --subdir 'work' 'work_daily' "Work Daily Note $(date +%F)"'';
     };
