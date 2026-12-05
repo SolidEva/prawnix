@@ -48,9 +48,9 @@
       "owner": "nix-community",
       "repo": "nixos-apple-silicon",
       "branch": "main",
-      "revision": "41bdf43ee2987611d956ca6fad6d684798ea5487",
-      "url": "https://github.com/nix-community/nixos-apple-silicon/archive/41bdf43ee2987611d956ca6fad6d684798ea5487.tar.gz",
-      "hash": "sha256-KYFg4islF6aMUUTmLBka+/8df6hFoPyBdOGB8afZoro="
+      "revision": "d01179ea63a945e81e344e3468c4d5964e89d329",
+      "url": "https://github.com/nix-community/nixos-apple-silicon/archive/d01179ea63a945e81e344e3468c4d5964e89d329.tar.gz",
+      "hash": "sha256-dLP4uZMJCgJ/byq+RKdTZ1aaAoEjT6Qxm1qIAdG0nAo="
     },
     "nixos-hardware": {
       "type": "GitHub",
@@ -58,9 +58,9 @@
       "owner": "NixOS",
       "repo": "nixos-hardware",
       "branch": "master",
-      "revision": "60a624466c08787ee8303393b7d4752d1826f14f",
-      "url": "https://github.com/NixOS/nixos-hardware/archive/60a624466c08787ee8303393b7d4752d1826f14f.tar.gz",
-      "hash": "sha256-BYhx89XJltnRyQeuDKHVL5eSqbbfAcOKuDts7QRsrxQ="
+      "revision": "274a526859231d19c0de183ffb3b97857461b6c8",
+      "url": "https://github.com/NixOS/nixos-hardware/archive/274a526859231d19c0de183ffb3b97857461b6c8.tar.gz",
+      "hash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo="
     },
     "nixos-mailserver": {
       "type": "Git",
@@ -98,9 +98,9 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-26.05",
-      "revision": "f3a73bcf5d1c5b75a66cf35a48957e30d41d647a",
-      "url": "https://github.com/NixOS/nixpkgs/archive/f3a73bcf5d1c5b75a66cf35a48957e30d41d647a.tar.gz",
-      "hash": "sha256-qVt97ILUu2DorFGGEi+mqVuzOF8R18fQLgFkHiLrNfE="
+      "revision": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
+      "url": "https://github.com/NixOS/nixpkgs/archive/64ac961a07ffd23b52f06ae9f6e6fc84dad7906e.tar.gz",
+      "hash": "sha256-ZFSdGT2a6iMRkmZY7tVc6Tuxuh2+udijk/COzwU+9Uo="
     },
     "nixpkgs-mistral-firmware": {
       "type": "GitHub",
