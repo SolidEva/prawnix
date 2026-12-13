@@ -11,6 +11,7 @@ let
   primary-eth="enp11s0";
 
   secrets = import "${sources.prawnix-secrets-rex}/default.nix";
+  sodabox = pkgs.callPackage "${sources.sodabox}/nix/package.nix" {};
 in
 {
   imports =
@@ -29,6 +30,11 @@ in
 
       "${sources.graphenix}/nix/modules/graphenix.nix"
     ];
+
+  environment.systemPackages = with pkgs; [
+    sodabox
+  ];
+
 
   services.graphenix = {
     enable = true;
