@@ -199,9 +199,9 @@
       "owner": "solideva",
       "repo": "sodabox",
       "branch": "main",
-      "revision": "3ae5dfd70799345943c2d49fc2a2dae3cc220f2a",
-      "url": "https://github.com/solideva/sodabox/archive/3ae5dfd70799345943c2d49fc2a2dae3cc220f2a.tar.gz",
-      "hash": "sha256-z8eeBwvKH4fBsk+aJECgG3OzBX98XxByurXQcBwVyxw="
+      "revision": "283386b449ac012f4ae11c6ab8f19c756420cc1a",
+      "url": "https://github.com/solideva/sodabox/archive/283386b449ac012f4ae11c6ab8f19c756420cc1a.tar.gz",
+      "hash": "sha256-+nqZwP2+KORfpEEldaFs3DDar0IaUaMDJ4VE4icMLN0="
     },
     "sops-nix": {
       "type": "GitHub",
