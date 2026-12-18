@@ -26,6 +26,7 @@
     ripgrep
     rsync
     sbctl
+    shpool
     sops
     ssh-to-age # for sops-nix
     tcpdump
