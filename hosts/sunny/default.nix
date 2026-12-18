@@ -36,13 +36,11 @@ in
 
   networking.hostName = "${hostname}"; # Define your hostname.
 
-  boot.initrd.systemd.enable = true;
-
   hardware.sensor.iio.enable = true;
 
   swapDevices = lib.mkForce [ {
     device = "/var/lib/swapfile";
-    size = 16*1024; # 8GiB, in MiB
+    size = 16*1024;
   } ];
 
   # Bootloader.
