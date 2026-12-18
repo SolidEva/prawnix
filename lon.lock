@@ -7,9 +7,9 @@
       "owner": "nix-community",
       "repo": "disko",
       "branch": "master",
-      "revision": "725ea35e410ad83be4931d1bff7e090eacaf3563",
-      "url": "https://github.com/nix-community/disko/archive/725ea35e410ad83be4931d1bff7e090eacaf3563.tar.gz",
-      "hash": "sha256-uZkBR7yHdIKUFB5SZdfgh1qkGfI3XmYmI/lTiquxbck="
+      "revision": "a4a30114d91417e1cb2e211418eb8a952cbfd760",
+      "url": "https://github.com/nix-community/disko/archive/a4a30114d91417e1cb2e211418eb8a952cbfd760.tar.gz",
+      "hash": "sha256-VIwO+hqaTPucB9gInsZNw3VCpLr+irPc+nq6IVZhpAc="
     },
     "graphenix": {
       "type": "GitHub",
@@ -27,9 +27,9 @@
       "owner": "solideva",
       "repo": "kopfrot",
       "branch": "main",
-      "revision": "cfee5e04d4f775ae1f51155e3f2f0fc4a54f6cc9",
-      "url": "https://github.com/solideva/kopfrot/archive/cfee5e04d4f775ae1f51155e3f2f0fc4a54f6cc9.tar.gz",
-      "hash": "sha256-ZpoZn6tmDmU9YuqQ5o8/4iSf9WMn36p2xWf7pkTDWyA="
+      "revision": "2618d09edbe9652e117fbbfa4c6da7100a820def",
+      "url": "https://github.com/solideva/kopfrot/archive/2618d09edbe9652e117fbbfa4c6da7100a820def.tar.gz",
+      "hash": "sha256-SKh1GsxAjRF1t9+v2sw3bKKqU8wA6iVCTxzBVZFawiA="
     },
     "lanzaboote": {
       "type": "GitHub",
@@ -58,18 +58,18 @@
       "owner": "NixOS",
       "repo": "nixos-hardware",
       "branch": "master",
-      "revision": "274a526859231d19c0de183ffb3b97857461b6c8",
-      "url": "https://github.com/NixOS/nixos-hardware/archive/274a526859231d19c0de183ffb3b97857461b6c8.tar.gz",
-      "hash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo="
+      "revision": "30df15cf202a5afb53eb10139ae6b8dc7ab2c920",
+      "url": "https://github.com/NixOS/nixos-hardware/archive/30df15cf202a5afb53eb10139ae6b8dc7ab2c920.tar.gz",
+      "hash": "sha256-9IrIkP24q8lL2Qz/8d5hYRzlhDS9XdkPXGpvbwTc368="
     },
     "nixos-mailserver": {
       "type": "Git",
       "fetchType": "git",
-      "branch": "nixos-26.05",
-      "revision": "b3e735a82a531e34ea3df3495026ca1d8a4e62fe",
-      "url": "https://gitlab.com/simple-nixos-mailserver/nixos-mailserver",
-      "hash": "sha256-ayqyWcMFat+/FPyzm6iABDWyQwqKw4dG5yY6tcmN53Y=",
-      "lastModified": 1792432400,
+      "branch": "nixos-26.11",
+      "revision": "e4ab306dd8e26b61918229b21b451249f4776227",
+      "url": "https://gitlab.com/simple-nixos-mailserver/nixos-mailserver.git",
+      "hash": "sha256-jdTfZKcLgeGhP8NrWz967x0cJQwiHUkpcLQPB7lY/rY=",
+      "lastModified": 1797329572,
       "submodules": false
     },
     "nixos-pi-zero-2": {
@@ -88,19 +88,19 @@
       "owner": "nix-community",
       "repo": "nixos-wsl",
       "branch": "main",
-      "revision": "05721a428830972f025a8575b1a19c418d422d1b",
-      "url": "https://github.com/nix-community/nixos-wsl/archive/05721a428830972f025a8575b1a19c418d422d1b.tar.gz",
-      "hash": "sha256-ncpk0eCCyhU7M7U/PGbtwb1PXqobksBBYbJJ13abV2g="
+      "revision": "6a2ea98aec4075b2f2c255c75727f77fee7783ff",
+      "url": "https://github.com/nix-community/nixos-wsl/archive/6a2ea98aec4075b2f2c255c75727f77fee7783ff.tar.gz",
+      "hash": "sha256-v1KzB3kZJOVwoT+qkSR74HQUAibiY2IwQQ2b5mkOLv0="
     },
     "nixpkgs": {
       "type": "GitHub",
       "fetchType": "tarball",
-      "owner": "NixOS",
+      "owner": "nixos",
       "repo": "nixpkgs",
-      "branch": "nixos-26.05",
-      "revision": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
-      "url": "https://github.com/NixOS/nixpkgs/archive/64ac961a07ffd23b52f06ae9f6e6fc84dad7906e.tar.gz",
-      "hash": "sha256-ZFSdGT2a6iMRkmZY7tVc6Tuxuh2+udijk/COzwU+9Uo="
+      "branch": "nixos-26.11",
+      "revision": "d33083e70a19ddc785e800fe616d5458c4651efb",
+      "url": "https://github.com/nixos/nixpkgs/archive/d33083e70a19ddc785e800fe616d5458c4651efb.tar.gz",
+      "hash": "sha256-L+QR2/Mrnz3s/osFfYnHwhWvRuLm4gRwi0CdcWtnN8Y="
     },
     "nixpkgs-mistral-firmware": {
       "type": "GitHub",
@@ -119,9 +119,9 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-unstable",
-      "revision": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "url": "https://github.com/NixOS/nixpkgs/archive/c555305170f8bdcc9d420912c04cdf3d6d61d08c.tar.gz",
-      "hash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io="
+      "revision": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+      "url": "https://github.com/NixOS/nixpkgs/archive/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6.tar.gz",
+      "hash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE="
     },
     "prawnix-secrets-decoyoctopus": {
       "type": "Git",
@@ -209,9 +209,9 @@
       "owner": "mic92",
       "repo": "sops-nix",
       "branch": "master",
-      "revision": "44931708c62937c2b1bf7953902989fa5bb9ee1b",
-      "url": "https://github.com/mic92/sops-nix/archive/44931708c62937c2b1bf7953902989fa5bb9ee1b.tar.gz",
-      "hash": "sha256-YU1LjDe1o2Ymg5zEiCHbmMXLkDCtxHQRiVqZ3nC5GGk="
+      "revision": "c60841d57ffe90c58b845298e873b63cca15afdd",
+      "url": "https://github.com/mic92/sops-nix/archive/c60841d57ffe90c58b845298e873b63cca15afdd.tar.gz",
+      "hash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc="
     },
     "wrappers": {
       "type": "GitHub",
@@ -219,9 +219,9 @@
       "owner": "BirdeeHub",
       "repo": "nix-wrapper-modules",
       "branch": "main",
-      "revision": "a47eb4c736e3ff1ca95637d99672a39a7f7bd35c",
-      "url": "https://github.com/BirdeeHub/nix-wrapper-modules/archive/a47eb4c736e3ff1ca95637d99672a39a7f7bd35c.tar.gz",
-      "hash": "sha256-JdP4Csa9nONRva//83Kq9pEvTws2nYBTaJ3CCZHInf0="
+      "revision": "fc3e6579bb446e6bbdc8f0f11aea149e350fe8f6",
+      "url": "https://github.com/BirdeeHub/nix-wrapper-modules/archive/fc3e6579bb446e6bbdc8f0f11aea149e350fe8f6.tar.gz",
+      "hash": "sha256-jWY3qgeVmPD37M263jTyQ5uQy+YU4+sWy8lB3MHtqfI="
     }
   }
 }
