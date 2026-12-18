@@ -46,15 +46,16 @@ let
             // If the position is unset or results in an overlap, the output is instead placed
             // automatically.
             position x=0 y=0
+
+            layout {
+                // You can change the default width of the new windows.
+                default-column-width { proportion 0.25; }
+            }
         }
 
         // set our wallpaper
         spawn-at-startup "swaybg" "-i" "/etc/wallpapers/horizontal/future_stacked_city.png" "-m" "fill"
 
-        layout {
-            // You can change the default width of the new windows.
-            default-column-width { proportion 0.25; }
-        }
       '';
     }
   );

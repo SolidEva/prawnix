@@ -30,7 +30,7 @@ let
             mode "2560x1600@60.000"
 
             // You can use integer or fractional scale, for example use 1.5 for 150% scale.
-            scale 1.5
+            scale 1.3
 
             // Transform allows to rotate the output counter-clockwise, valid values are:
             // normal, 90, 180, 270, flipped, flipped-90, flipped-180 and flipped-270.
@@ -76,6 +76,11 @@ let
             // If the position is unset or results in an overlap, the output is instead placed
             // automatically.
             position x=0 y=0
+
+            layout {
+                // You can change the default width of the new windows.
+                default-column-width { proportion 0.25; }
+            }
         }
 
         // set our wallpaper
