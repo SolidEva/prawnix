@@ -190,9 +190,7 @@ in
 
 # remote unlock
   boot.initrd = {
-    # Enable systemd in the initial ramdisk environment
     systemd = {
-      enable = true;
       # Configure networking using systemd's network manager
 
       # if you don't need to override any of the
