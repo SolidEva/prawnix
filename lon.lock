@@ -48,9 +48,9 @@
       "owner": "solideva",
       "repo": "nixos-apple-silicon",
       "branch": "eva",
-      "revision": "67977fa10682679872dfe4795a06c0d005d3a222",
-      "url": "https://github.com/solideva/nixos-apple-silicon/archive/67977fa10682679872dfe4795a06c0d005d3a222.tar.gz",
-      "hash": "sha256-8MfP1aem48WlX0BAy3g2IN2sLQ8j3g5nx6TOIrnEhcM="
+      "revision": "fc4202636a395c5c196b537d863e3e085d52cf5a",
+      "url": "https://github.com/solideva/nixos-apple-silicon/archive/fc4202636a395c5c196b537d863e3e085d52cf5a.tar.gz",
+      "hash": "sha256-RXKjY/DwZAMxFJQU6Cs4hiDi6GGq9m9d9S9lPpxdVas="
     },
     "nixos-hardware": {
       "type": "GitHub",
@@ -187,10 +187,10 @@
       "type": "Git",
       "fetchType": "git",
       "branch": "main",
-      "revision": "91c788302d0a32221913e05f842d3609891db028",
+      "revision": "750493bfc16463dfcb8249de2db2b937fa6a9c8a",
       "url": "/home/eva/prawnix-secrets-sunny/",
-      "hash": "sha256-cDJcVoY8SuFhzLsOu2HSctJyoQJFkg3sVdKbYG9HRBI=",
-      "lastModified": 1791398308,
+      "hash": "sha256-fglIC5VLEU2GkhPlnx76muWhC2Yo3x8y3AOG7/J6mIU=",
+      "lastModified": 1797607024,
       "submodules": false
     },
     "sodabox": {

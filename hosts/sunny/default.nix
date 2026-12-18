@@ -11,6 +11,7 @@ let
   platform = "laptop";
 
   apple-silicon-support = (import sources.nixos-apple-silicon {});
+  secrets = import "${sources.prawnix-secrets-sunny}/default.nix";
 in
 {
   imports =
@@ -37,6 +38,8 @@ in
   networking.hostName = "${hostname}"; # Define your hostname.
 
   hardware.sensor.iio.enable = true;
+
+  nix.settings.access-tokens = [ "${secrets.github_pat}" ];
 
   swapDevices = lib.mkForce [ {
     device = "/var/lib/swapfile";
