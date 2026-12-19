@@ -44,7 +44,6 @@ in
       # "${sources.prawnix-secrets-mistral}/remote-builders.nix"
       # configure zswap as swap
       (self + /modules/swap/zswap.nix)
-      # use sway
       (self + /modules/niri/${hostname}.nix)
       # use our wallpapers
       (self + /modules/wallpapers/default.nix)
