@@ -44,7 +44,7 @@ in
   services.xserver.updateDbusEnvironment = true;
 
   environment.systemPackages = with pkgs; [
-    alacritty
+    kitty
     brightnessctl
     swaybg
     swaylock
@@ -84,7 +84,7 @@ in
     (pkgs.makeDesktopItem {
       name = "network-settings";
       desktopName = "Network Settings";
-      exec = "/run/current-system/sw/bin/alacritty --command ${nmtuiLauncher}";
+      exec = "/run/current-system/sw/bin/kitty ${nmtuiLauncher}";
       keywords = [
         "wifi"
         "network"

@@ -1,10 +1,9 @@
 a multi-host nixos configuration which defines a reasonable nixos system, made up of:
-- sway
-- gdm
+- niri
 - a number of tools for settings management (wifi, bluetooth, sound, etc)
-- alacritty
-- zsh
-- neovim (nixvim via a nvix fork)
+- kitty
+- fish
+- helix
 
 this is configured for my use case, but you might find the modules helpful.
 laptop, desktop, and server uses are considered

@@ -48,8 +48,6 @@ in
       (self + /modules/niri/${hostname}.nix)
       # use our wallpapers
       (self + /modules/wallpapers/default.nix)
-      # use alacritty
-      (self + /modules/alacritty/${platform}.nix)
       # application suite
       (self + /modules/applications/graphical-full.nix)
       (self + /modules/applications/graphical-x86.nix)

@@ -25,8 +25,6 @@ in
       (self + /modules/niri/${hostname}.nix)
       # use our wallpapers
       (self + /modules/wallpapers/default.nix)
-      # use alacritty
-      (self + /modules/alacritty/${platform}.nix)
       (self + /modules/applications/graphical-full.nix)
       (self + /modules/applications/configs/wireguard.nix)
       "${sources.prawnix-secrets-sunny}/remote-builders-optional.nix"

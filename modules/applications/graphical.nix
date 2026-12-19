@@ -7,6 +7,7 @@
   [
     ./minimal-dev.nix
     (self + /modules/applications/configs/keepmenu.nix)
+    (self + /modules/kitty/default.nix)
   ];
 
 # Allow unfree packages

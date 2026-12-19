@@ -23,8 +23,6 @@ in
       (inputs.self + /modules/wallpapers/default.nix)
       # use zsh4humans
       (inputs.self + /modules/zsh/default.nix)
-      # use alacritty
-      (inputs.self + /modules/alacritty/${platform}.nix)
       # application suite
       (inputs.self + /modules/applications/graphical-full.nix)
       # application specific inclusions/configurations
