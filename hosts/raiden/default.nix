@@ -35,8 +35,9 @@ in
       # application specific inclusions/configurations
       (self + /modules/applications/configs/firefox-work.nix)
       (self + /modules/applications/configs/wireguard.nix)
-      # secure boot
+      # boot security
       (self + /modules/bootsecurity/secureboot.nix)
+      (self + /modules/bootsecurity/measuredboot.nix)
     ];
 
   networking.hostName = "${hostname}"; # Define your hostname.
