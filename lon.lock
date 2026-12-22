@@ -167,10 +167,10 @@
       "type": "Git",
       "fetchType": "git",
       "branch": "main",
-      "revision": "95f6988669915d18d409c6d94e0211f872131d37",
+      "revision": "d6953342055f6df0611c607a10e23f8d13cd572f",
       "url": "/home/eva/prawnix-secrets-revolverocelot/",
-      "hash": "sha256-ML6Y1aIOpEEiaJAGnc4D6CVg6Q3/FFoy7UtBRJWU0ic=",
-      "lastModified": 1790697591,
+      "hash": "sha256-gl5+umdFeTpASeiaXul2wX+Urr7lxJjh0UmhYFt7F8g=",
+      "lastModified": 1797967475,
       "submodules": false
     },
     "prawnix-secrets-rex": {

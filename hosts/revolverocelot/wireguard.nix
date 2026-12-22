@@ -88,10 +88,18 @@ in
         {
           PublicKey = secrets.wireguard_sunny_pub;
           AllowedIPs = [
-            "beef:beef:beef::4/128"
-            "192.168.26.4/32"
+            "beef:beef:beef::9/128"
+            "192.168.26.9/32"
           ];
           PresharedKeyFile = config.sops.secrets."wireguard/presharedkey/sunny".path;
+        }
+        {
+          PublicKey = secrets.wireguard_raildog_pub;
+          AllowedIPs = [
+            "beef:beef:beef::7/128"
+            "192.168.26.7/32"
+          ];
+          PresharedKeyFile = config.sops.secrets."wireguard/presharedkey/raildog".path;
         }
         {
           PublicKey = secrets.wireguard_android_pub;
