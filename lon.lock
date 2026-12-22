@@ -42,6 +42,16 @@
       "url": "https://github.com/nix-community/lanzaboote/archive/v1.2.0.tar.gz",
       "hash": "sha256-sr4Kfp6yaXUeyKL6n0Y8/ElcR3momIRC20HFc+LF22s="
     },
+    "minnixsoda": {
+      "type": "GitHub",
+      "fetchType": "tarball",
+      "owner": "solideva",
+      "repo": "minnixsoda",
+      "branch": "main",
+      "revision": "60ec5ca7cd46abbcf75eec915baa9554084d77cd",
+      "url": "https://github.com/solideva/minnixsoda/archive/60ec5ca7cd46abbcf75eec915baa9554084d77cd.tar.gz",
+      "hash": "sha256-Ht+PQwT1H0iQHBNLVVfunEocYpWwDDQXCoxjL7PRxIQ="
+    },
     "nixos-apple-silicon": {
       "type": "GitHub",
       "fetchType": "tarball",
@@ -167,10 +177,10 @@
       "type": "Git",
       "fetchType": "git",
       "branch": "main",
-      "revision": "ff1d93307f8ee2067a5b157c7f0c218ba32a24b2",
+      "revision": "6097c7ae2c1d6591ae0341a3eb230a6a0d917cdb",
       "url": "/home/eva/prawnix-secrets-rex/",
-      "hash": "sha256-26D0JMFVpt/vSTgnYweSajb49U0yQpTJVDT+58qWjks=",
-      "lastModified": 1792841575,
+      "hash": "sha256-KujHldYAZVk1R3XDQDcaS+Cu25ImuR+AEPBX6t7Qn8I=",
+      "lastModified": 1797866034,
       "submodules": false
     },
     "prawnix-secrets-solidsnake": {
@@ -192,16 +202,6 @@
       "hash": "sha256-fglIC5VLEU2GkhPlnx76muWhC2Yo3x8y3AOG7/J6mIU=",
       "lastModified": 1797607024,
       "submodules": false
-    },
-    "sodabox": {
-      "type": "GitHub",
-      "fetchType": "tarball",
-      "owner": "solideva",
-      "repo": "sodabox",
-      "branch": "main",
-      "revision": "283386b449ac012f4ae11c6ab8f19c756420cc1a",
-      "url": "https://github.com/solideva/sodabox/archive/283386b449ac012f4ae11c6ab8f19c756420cc1a.tar.gz",
-      "hash": "sha256-+nqZwP2+KORfpEEldaFs3DDar0IaUaMDJ4VE4icMLN0="
     },
     "sops-nix": {
       "type": "GitHub",

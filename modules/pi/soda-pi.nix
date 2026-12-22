@@ -1,0 +1,16 @@
+{
+  pkgs,
+  ...
+}:
+let
+
+in
+{
+  imports = [
+    ./pi.nix
+  ];
+  programs.pi-coding-agent = {
+    enable = true;
+    plugins = [ (pkgs.callPackage ./pi-plugins/pi-notify.nix { }) ];
+  };
+}

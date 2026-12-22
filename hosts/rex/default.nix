@@ -11,7 +11,6 @@ let
   primary-eth="enp11s0";
 
   secrets = import "${sources.prawnix-secrets-rex}/default.nix";
-  sodabox = pkgs.callPackage "${sources.sodabox}/nix/package.nix" {};
 in
 {
   imports =
@@ -25,16 +24,10 @@ in
       (self + /modules/applications/minimal-dev.nix)
       # secrets
       ./sops.nix
-
       (self + /modules/applications/configs/syncthing.nix)
-
       "${sources.graphenix}/nix/modules/graphenix.nix"
+      ./soda.nix
     ];
-
-  environment.systemPackages = with pkgs; [
-    sodabox
-  ];
-
 
   services.graphenix = {
     enable = true;
@@ -148,6 +141,10 @@ in
       };
     };
   };
+
+  # users.users.eva = {
+  #  extraGroups = [ "kvm" ];
+  # };
 
 
   # This option defines the first version of NixOS you have installed on this particular machine,

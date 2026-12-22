@@ -1,7 +1,7 @@
 # general applications
 { pkgs, user, sources, ... }:
 let
-  sodabox = pkgs.callPackage "${sources.sodabox}/nix/package.nix" {};
+  minnixsoda = pkgs.callPackage "${sources.minnixsoda}/nix/package.nix" {};
 in
 {
   imports =
@@ -52,7 +52,7 @@ in
     vorta
     wireshark
     yt-dlp
-    sodabox
+    minnixsoda
   ];
 
   users.users.${user}.extraGroups = ["adbusers" "kvm"]; # for android dev
