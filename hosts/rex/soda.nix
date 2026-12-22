@@ -59,6 +59,16 @@ in
         extraConfig = {
           imports = [ (self + /modules/pi/soda-pi-qwen.nix) ];
           programs.git.enable = true;
+
+          # make running random things in development shells a bit easier
+          # programs.nix-ld.enable = true;
+          virtualisation.docker = {
+            enable = true;
+            # hack around tiny rootfs in sodabox
+            daemon.settings = {
+              data-root = "/var/work/docker";
+            };
+          };
         };
 
         policy = {
@@ -144,6 +154,16 @@ in
         extraConfig = {
           imports = [ (self + /modules/pi/soda-pi-glm.nix) ];
           programs.git.enable = true;
+
+          # make running random things in development shells a bit easier
+          # programs.nix-ld.enable = true;
+          virtualisation.docker = {
+            enable = true;
+            # hack around tiny rootfs in sodabox
+            daemon.settings = {
+              data-root = "/var/work/docker";
+            };
+          };
         };
 
         policy = {
