@@ -31,6 +31,11 @@ in
         group = "systemd-network";
         mode = "0640";
       };
+      "wireguard/presharedkey/raildog" = {
+        owner = "systemd-network";
+        group = "systemd-network";
+        mode = "0640";
+      };
     };
   };
  }

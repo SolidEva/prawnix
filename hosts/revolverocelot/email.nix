@@ -37,6 +37,9 @@ in
     virtualHosts.${config.mailserver.fqdn}.enableACME = true;
   };
 
+  # Enable a local DNSSEC validating resolver
+  services.unbound.enable = true;
+
   mailserver = {
     enable = true;
     stateVersion = 5;

@@ -17,10 +17,32 @@ in
     internalInterfaces = [ "wg0" ];
   };
 
-  services.resolved.settings.Resolve = {
-    DNSStubListener=true;
-    DNSStubListenerExtra=["192.168.26.1" "beef:beef:beef::1"];
+  services.resolved.enable = false;
+  services.unbound = {
+    enable = true;
+
+    settings.server = {
+       interface = [
+         "127.0.0.1"
+         "::1"
+         "192.168.26.1"
+         "beef:beef:beef::1"
+       ];
+
+       # unbound refuses queries from non-loopback clients by default;
+       # listening on LAN addresses implies serving them, so allow those nets
+       access-control = [
+         "127.0.0.0/8 allow"
+         "::1/128 allow"
+         "192.168.26.0/24 allow"
+         "beef:beef:beef::/64 allow"
+       ];
+
+       do-ip4 = true;
+       do-ip6 = true;
+     };
   };
+
 
 
   # rather than open up port 53 for all interfaces, only open it for the wg interface
