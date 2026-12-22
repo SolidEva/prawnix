@@ -7,6 +7,68 @@
 }:
 let
   secrets = import "${sources.prawnix-secrets-rex}/default.nix";
+  rules = [
+    {
+      kind = "domain";
+      name = "github.com";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "raw.githubusercontent.com";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "crates.io";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "cache.nixos.org";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "channels.nixos.org";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "tarballs.nixos.org";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "duckduckgo.com";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "google.com";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "duckduckgo.com";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "reddit.com";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "searx.be";
+      ports = "443";
+    }
+    {
+      kind = "domain";
+      name = "releases.nixos.org";
+      ports = "443";
+    }
+  ];
 in
 {
   imports = [
@@ -72,53 +134,7 @@ in
         };
 
         policy = {
-          rules = [
-            {
-              kind = "domain";
-              name = "channels.nixos.org";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "github.com";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "cache.nixos.org";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "duckduckgo.com";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "google.com";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "duckduckgo.com";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "reddit.com";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "searx.be";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "releases.nixos.org";
-              ports = "443";
-            }
-          ];
+          rules = rules;
         };
 
         gateway = {
@@ -167,55 +183,9 @@ in
         };
 
         policy = {
-          rules = [
-            {
-              kind = "domain";
-              name = "channels.nixos.org";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "github.com";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "cache.nixos.org";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "duckduckgo.com";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "google.com";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "duckduckgo.com";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "reddit.com";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "searx.be";
-              ports = "443";
-            }
-            {
-              kind = "domain";
-              name = "releases.nixos.org";
-              ports = "443";
-            }
-          ];
+          rules = rules;
         };
-
+        
         gateway = {
           enable = true;
           quota = "unlimited";
