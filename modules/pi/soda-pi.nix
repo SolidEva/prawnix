@@ -11,6 +11,6 @@ in
   ];
   programs.pi-coding-agent = {
     enable = true;
-    plugins = [ (pkgs.callPackage ./pi-plugins/pi-notify.nix { }) ];
+    plugins = [ (pkgs.callPackage ./pi-plugins/pi-notify.nix { }) (pkgs.callPackage ./pi-plugins/ponytail.nix {})];
   };
 }
