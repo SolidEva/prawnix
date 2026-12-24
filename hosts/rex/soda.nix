@@ -10,32 +10,7 @@ let
   rules = [
     {
       kind = "domain";
-      name = "github.com";
-      ports = "443";
-    }
-    {
-      kind = "domain";
-      name = "raw.githubusercontent.com";
-      ports = "443";
-    }
-    {
-      kind = "domain";
       name = "crates.io";
-      ports = "443";
-    }
-    {
-      kind = "domain";
-      name = "cache.nixos.org";
-      ports = "443";
-    }
-    {
-      kind = "domain";
-      name = "channels.nixos.org";
-      ports = "443";
-    }
-    {
-      kind = "domain";
-      name = "tarballs.nixos.org";
       ports = "443";
     }
     {
@@ -61,11 +36,6 @@ let
     {
       kind = "domain";
       name = "searx.be";
-      ports = "443";
-    }
-    {
-      kind = "domain";
-      name = "releases.nixos.org";
       ports = "443";
     }
   ];
@@ -126,7 +96,7 @@ in
           # programs.nix-ld.enable = true;
           virtualisation.docker = {
             enable = true;
-            # hack around tiny rootfs in sodabox
+            # rootfs is tiny, store docker state dir on work disk
             daemon.settings = {
               data-root = "/var/work/docker";
             };
@@ -134,6 +104,10 @@ in
         };
 
         policy = {
+          profiles = {
+            github = true;
+            nixos = true;
+          };
           rules = rules;
         };
 
@@ -175,7 +149,7 @@ in
           # programs.nix-ld.enable = true;
           virtualisation.docker = {
             enable = true;
-            # hack around tiny rootfs in sodabox
+            # rootfs is tiny, store docker state dir on work disk
             daemon.settings = {
               data-root = "/var/work/docker";
             };
@@ -183,6 +157,10 @@ in
         };
 
         policy = {
+          profiles = {
+            github = true;
+            nixos = true;
+          };
           rules = rules;
         };
         
