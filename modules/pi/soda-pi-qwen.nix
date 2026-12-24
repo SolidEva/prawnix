@@ -19,10 +19,12 @@ let
           };
           thinkingLevelMap = {
             off = "none";
+            minimal = null;
             low = "low";
-            medium = "none";
+            medium = null;
             high = "high";
             xhigh = "xhigh";
+            max = null;
           };
         }
       ];
@@ -36,6 +38,9 @@ in
   programs.pi-coding-agent = {
     models = {
       providers = piQwenProvider;
+    };
+    settings = {
+      defaultThinkingLevel = "xhigh";
     };
   };
 }
