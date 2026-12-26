@@ -66,7 +66,10 @@ let
     paths = [ cfg.package ];
     nativeBuildInputs = [ pkgs.makeWrapper ];
     postBuild = ''
-      wrapProgram "$out/bin/pi" --run "${seeder}/bin/pi-seed-agent-dir"
+      wrapProgram "$out/bin/pi" \
+        ${lib.escapeShellArgs (lib.concatLists (lib.mapAttrsToList (name: value: [ "--set"
+ name value ]) cfg.extraEnv))} \
+        --run "${seeder}/bin/pi-seed-agent-dir"
     '';
   };
 in
@@ -118,6 +121,15 @@ in
       type = lib.types.nullOr lib.types.lines;
       default = null;
       description = "Appended to pi's system prompt (APPEND_SYSTEM.md, symlinked).";
+    };
+
+    extraEnv = lib.mkOption {
+      type = lib.types.attrsOf lib.types.str;
+      default = { };
+      example = {
+        PONYTAIL_HIDE_STATUS = "1";
+      };
+      description = "Extra environment variables set in the wrapped `pi`.";
     };
   };
 
