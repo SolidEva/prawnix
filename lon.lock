@@ -43,14 +43,14 @@
       "hash": "sha256-sr4Kfp6yaXUeyKL6n0Y8/ElcR3momIRC20HFc+LF22s="
     },
     "minnixsoda": {
-      "type": "Git",
-      "fetchType": "git",
-      "branch": "git_sync",
-      "revision": "b21f5d9524cbc828963313bc5b0cbe197ed73a9f",
-      "url": "/home/eva/repos/minnixsoda/",
-      "hash": "sha256-PA//N4cfdPgs14BdLc2J+ur1GVsx27saC1pEd+lCok4=",
-      "lastModified": 1798125763,
-      "submodules": false
+      "type": "GitHub",
+      "fetchType": "tarball",
+      "owner": "solideva",
+      "repo": "minnixsoda",
+      "branch": "main",
+      "revision": "ec739cb7dff38d352ea0cb489edcccf5fba39b42",
+      "url": "https://github.com/solideva/minnixsoda/archive/ec739cb7dff38d352ea0cb489edcccf5fba39b42.tar.gz",
+      "hash": "sha256-FmMPwAKqKlzN2CqEGz+GVCeilFGMGqa5TnOEOnWFzeM="
     },
     "nixos-apple-silicon": {
       "type": "GitHub",
