@@ -176,6 +176,58 @@ in
           ];
         };
       };
+      mangovm = {
+        cpus = 12;
+        mem = "12G";
+        disk = "100G";
+        homeDisk = "10G";
+        persist = "full";
+
+        nixpkgs = sources.nixpkgs-unstable;
+        packages = [
+          pkgs.git
+          pkgs.helix
+          pkgs.coreutils
+          pkgs.bashInteractive
+          pkgs.ripgrep
+          pkgs.python3
+        ];
+
+        extraConfig = {
+          imports = [ (self + /modules/pi/soda-pi-glm.nix) ];
+          programs.git.enable = true;
+
+          # make running random things in development shells a bit easier
+          # programs.nix-ld.enable = true;
+          virtualisation.docker = {
+            enable = true;
+            # rootfs is tiny, store docker state dir on work disk
+            daemon.settings = {
+              data-root = "/var/work/docker";
+            };
+          };
+        };
+
+        policy = {
+          profiles = {
+            github = true;
+            nixos = true;
+          };
+          rules = rules;
+        };
+        
+        gateway = {
+          enable = true;
+          quota = "unlimited";
+          models = [
+            {
+              alias = "default";
+              provider = "bigprovider";
+              model = "glm-latest";
+            }
+          ];
+        };
+      };
     };
   };
 }
