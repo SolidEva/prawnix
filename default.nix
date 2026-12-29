@@ -1,6 +1,6 @@
 # default.nix
 {
-  self ? (import ./. { }),
+  self ? (builtins.fetchGit ./.),
   system ? (builtins.currentSystem or null),
 
   sources ? (import ./lon.nix),

@@ -1,23 +1,8 @@
 { self, sources, pkgs, nixpkgs, lib ? pkgs.lib, ... }:
 
 let
-  git = "${self.outPath}/.git";
-  # by using fetchgit we get to know whether the repo is dirty or not, but we have to incur the cost of copying the repo to the store
-  configRev = if builtins.pathExists git then
-    let
-      repo = (builtins.fetchGit self.outPath);
-    in
-    repo.dirtyShortRev or repo.shortRev else null;
-  # most of the time that is fine, but if a copy to the store is unacceptable for some reason then
-  # instead we could use the following, which can't tell us if the repo is dirty
-  # if pathExists git then commitIdFromGitRepo git else null;
-
-  lastModifiedDate = if builtins.pathExists git then
-    let
-      repo = (builtins.fetchGit self.outPath);
-    in
-    (builtins.substring 0 8 repo.lastModifiedDate) else null;
-
+  configRev = self.dirtyShortRev or self.shortRev;
+  lastModifiedDate = builtins.substring 0 8 self.lastModifiedDate;
 
   # to perfectly emulate flakes, we would want to add all of the source we use on
   # a specific system so we can add them to the flake registry
