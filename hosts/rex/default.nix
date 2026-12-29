@@ -29,6 +29,9 @@ in
       ./soda.nix
     ];
 
+
+  programs.mosh.enable = true;
+
   services.graphenix = {
     enable = true;
     dataDir = "/media/build/graphene/";
