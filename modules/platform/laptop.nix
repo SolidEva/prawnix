@@ -22,4 +22,16 @@
   # dont shut down on a quick power button press
   # hold still works as expected
   services.logind.settings.Login.HandlePowerKey = "ignore";
+
+  # more reliable ssh to rex on flaky connections
+  programs.ssh.extraConfig = ''
+    Host rex
+      ServerAliveInterval 15
+      ServerAliveCountMax 3
+      TCPKeepAlive yes
+      Compression yes
+      ControlPath ~/.ssh/cm-%r@%h:%p
+      ControlMaster auto
+      ControlPersist 10m
+  '';
 }
