@@ -35,6 +35,7 @@
     ruff # linter for python
     rustc
     treefmt
+    mosh
 
     # android dev
     android-tools
