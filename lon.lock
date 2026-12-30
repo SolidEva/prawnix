@@ -48,9 +48,9 @@
       "owner": "solideva",
       "repo": "minnixsoda",
       "branch": "main",
-      "revision": "0c43875cd64c36993c747d30e1a064f757487c65",
-      "url": "https://github.com/solideva/minnixsoda/archive/0c43875cd64c36993c747d30e1a064f757487c65.tar.gz",
-      "hash": "sha256-iP+UDbGQv+mEjTx71YpZcrxLHavduM8mMrbNnxUnORU="
+      "revision": "9eebcb5788c89bc165e7b1df03d1a41010cdf5a7",
+      "url": "https://github.com/solideva/minnixsoda/archive/9eebcb5788c89bc165e7b1df03d1a41010cdf5a7.tar.gz",
+      "hash": "sha256-LtDk574PG6gqP86CsKOr3XmP9F4h1W/SfhLdKEhHVsw="
     },
     "nixos-apple-silicon": {
       "type": "GitHub",
