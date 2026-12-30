@@ -37,6 +37,7 @@
     wireguard-tools
     wget
     zenith # top/htop replacement
+    zmx
 
     # nix specific tools
     optnix # useful for local search of nixos options
