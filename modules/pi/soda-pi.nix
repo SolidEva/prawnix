@@ -15,6 +15,7 @@ in
       (pkgs.callPackage ./pi-plugins/pi-notify.nix {})
       (pkgs.callPackage ./pi-plugins/ponytail.nix {})
       (pkgs.callPackage ./pi-plugins/pi-context-view.nix {})
+      (pkgs.callPackage ./pi-plugins/pi-hostname.nix {})
     ];
     extraEnv = {
       PONYTAIL_HIDE_STATUS = "1";
