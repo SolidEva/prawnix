@@ -56,49 +56,49 @@ in
   networking.firewall.extraCommands = ''
   # IPV6 rules
   # enable MASQUERADE from wg0
-  ip6tables -t nat  --new-chain ${wireguard_peer_post_chain};
-  ip6tables -t nat -A POSTROUTING -j ${wireguard_peer_post_chain}
-  ip6tables -t nat -A ${wireguard_peer_post_chain} -i wg0 -o enp1s0 -j MASQUERADE
+  ip6tables -w -t nat --new-chain ${wireguard_peer_post_chain} 2>/dev/null || true
+  ip6tables -w -t nat -A POSTROUTING -j ${wireguard_peer_post_chain}
+  ip6tables -w -t nat -A ${wireguard_peer_post_chain} -i wg0 -o enp1s0 -j MASQUERADE
 
   # allow dns lookups from wg0
-  ip6tables  --new-chain ${wireguard_peer_input_chain};
-  ip6tables  -A INPUT -j ${wireguard_peer_input_chain}
-  ip6tables  -A ${wireguard_peer_input_chain} -i wg0 -p tcp --dport 53 -j ACCEPT
-  ip6tables  -A ${wireguard_peer_input_chain} -i wg0 -p udp --dport 53 -j ACCEPT
+  ip6tables -w --new-chain ${wireguard_peer_input_chain} 2>/dev/null || true
+  ip6tables -w -A INPUT -j ${wireguard_peer_input_chain}
+  ip6tables -w -A ${wireguard_peer_input_chain} -i wg0 -p tcp --dport 53 -j ACCEPT
+  ip6tables -w -A ${wireguard_peer_input_chain} -i wg0 -p udp --dport 53 -j ACCEPT
 
   # IPV4 rules
   # enable MASQUERADE from wg0
-  iptables -t nat  --new-chain ${wireguard_peer_post_chain};
-  iptables -t nat -A POSTROUTING -j ${wireguard_peer_post_chain}
-  iptables -t nat -A ${wireguard_peer_post_chain} -i wg0 -o enp1s0 -j MASQUERADE
+  iptables -w -t nat --new-chain ${wireguard_peer_post_chain} 2>/dev/null || true
+  iptables -w -t nat -A POSTROUTING -j ${wireguard_peer_post_chain}
+  iptables -w -t nat -A ${wireguard_peer_post_chain} -i wg0 -o enp1s0 -j MASQUERADE
 
   # allow dns lookups from wg0
-  iptables  --new-chain ${wireguard_peer_input_chain};
-  iptables  -A INPUT -j ${wireguard_peer_input_chain}
-  iptables  -A ${wireguard_peer_input_chain} -i wg0 -p tcp --dport 53 -j ACCEPT
-  iptables  -A ${wireguard_peer_input_chain} -i wg0 -p udp --dport 53 -j ACCEPT
+  iptables -w --new-chain ${wireguard_peer_input_chain} 2>/dev/null || true
+  iptables -w -A INPUT -j ${wireguard_peer_input_chain}
+  iptables -w -A ${wireguard_peer_input_chain} -i wg0 -p tcp --dport 53 -j ACCEPT
+  iptables -w -A ${wireguard_peer_input_chain} -i wg0 -p udp --dport 53 -j ACCEPT
   '';
 
   # clean up our chains, otherwise every rebuild just adds the rules again and again :p
   # have to use ${ignore_result} otherwise the rebuild will fail if these chains dont already exist
   networking.firewall.extraStopCommands = ''
   # Remove IPV4 chains
-  iptables -t nat -D POSTROUTING -j ${wireguard_peer_post_chain} ${ignore_result}
-  iptables -t nat --flush ${wireguard_peer_post_chain} ${ignore_result}
-  iptables -t nat --delete-chain ${wireguard_peer_post_chain} ${ignore_result}
+  iptables -w -t nat -D POSTROUTING -j ${wireguard_peer_post_chain} ${ignore_result}
+  iptables -w -t nat --flush ${wireguard_peer_post_chain} ${ignore_result}
+  iptables -w -t nat --delete-chain ${wireguard_peer_post_chain} ${ignore_result}
 
-  iptables -D INPUT -j ${wireguard_peer_input_chain} ${ignore_result}
-  iptables --flush ${wireguard_peer_input_chain} ${ignore_result}
-  iptables --delete-chain ${wireguard_peer_input_chain} ${ignore_result}
+  iptables -w -D INPUT -j ${wireguard_peer_input_chain} ${ignore_result}
+  iptables -w --flush ${wireguard_peer_input_chain} ${ignore_result}
+  iptables -w --delete-chain ${wireguard_peer_input_chain} ${ignore_result}
 
   # Remove IPV6 chains
-  ip6tables -t nat -D POSTROUTING -j ${wireguard_peer_post_chain} ${ignore_result}
-  ip6tables -t nat --flush ${wireguard_peer_post_chain} ${ignore_result}
-  ip6tables -t nat --delete-chain ${wireguard_peer_post_chain} ${ignore_result}
+  ip6tables -w -t nat -D POSTROUTING -j ${wireguard_peer_post_chain} ${ignore_result}
+  ip6tables -w -t nat --flush ${wireguard_peer_post_chain} ${ignore_result}
+  ip6tables -w -t nat --delete-chain ${wireguard_peer_post_chain} ${ignore_result}
 
-  ip6tables -D INPUT -j ${wireguard_peer_input_chain} ${ignore_result}
-  ip6tables --flush ${wireguard_peer_input_chain} ${ignore_result}
-  ip6tables --delete-chain ${wireguard_peer_input_chain} ${ignore_result}
+  ip6tables -w -D INPUT -j ${wireguard_peer_input_chain} ${ignore_result}
+  ip6tables -w --flush ${wireguard_peer_input_chain} ${ignore_result}
+  ip6tables -w --delete-chain ${wireguard_peer_input_chain} ${ignore_result}
   '';
 
   services.resolved.settings.Resolve = {

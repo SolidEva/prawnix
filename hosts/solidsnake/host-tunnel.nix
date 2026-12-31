@@ -72,43 +72,43 @@ in
   networking.firewall.extraCommands = ''
 
   # IPV6 rules
-  ip6tables -t nat  --new-chain ${wireguard_peer_post_chain};
-  ip6tables -t nat -A POSTROUTING -j ${wireguard_peer_post_chain}
-  ip6tables -t nat -A ${wireguard_peer_post_chain} -o wg0 -j MASQUERADE
+  ip6tables -w -t nat --new-chain ${wireguard_peer_post_chain} 2>/dev/null || true
+  ip6tables -w -t nat -A POSTROUTING -j ${wireguard_peer_post_chain}
+  ip6tables -w -t nat -A ${wireguard_peer_post_chain} -o wg0 -j MASQUERADE
 
-  ip6tables --new-chain ${wireguard_limiter}
-  ip6tables -A INPUT -j ${wireguard_limiter}
-  ip6tables -A ${wireguard_limiter} -p ipv6-icmp -i wg0 -j ACCEPT
-  ip6tables -A ${wireguard_limiter} -i wg0 -j DROP
+  ip6tables -w --new-chain ${wireguard_limiter} 2>/dev/null || true
+  ip6tables -w -A INPUT -j ${wireguard_limiter}
+  ip6tables -w -A ${wireguard_limiter} -p ipv6-icmp -i wg0 -j ACCEPT
+  ip6tables -w -A ${wireguard_limiter} -i wg0 -j DROP
 
   # IPV4 rules
-  iptables -t nat  --new-chain ${wireguard_peer_post_chain};
-  iptables -t nat -A POSTROUTING -j ${wireguard_peer_post_chain}
-  iptables -t nat -A ${wireguard_peer_post_chain} -o wg0 -j MASQUERADE
+  iptables -w -t nat --new-chain ${wireguard_peer_post_chain} 2>/dev/null || true
+  iptables -w -t nat -A POSTROUTING -j ${wireguard_peer_post_chain}
+  iptables -w -t nat -A ${wireguard_peer_post_chain} -o wg0 -j MASQUERADE
 
-  iptables --new-chain ${wireguard_limiter}
-  iptables -A INPUT -j ${wireguard_limiter}
-  iptables -A ${wireguard_limiter} -p ipv6-icmp -i wg0 -j ACCEPT
-  iptables -A ${wireguard_limiter} -i wg0 -j DROP
+  iptables -w --new-chain ${wireguard_limiter} 2>/dev/null || true
+  iptables -w -A INPUT -j ${wireguard_limiter}
+  iptables -w -A ${wireguard_limiter} -p ipv6-icmp -i wg0 -j ACCEPT
+  iptables -w -A ${wireguard_limiter} -i wg0 -j DROP
   '';
 
   # clean up our chain, otherwise every rebuild just adds the rules again and again :p
   networking.firewall.extraStopCommands = ''
-  ip6tables -t nat -D POSTROUTING -j ${wireguard_peer_post_chain} ${ignore_result}
-  ip6tables -t nat --flush ${wireguard_peer_post_chain} ${ignore_result}
-  ip6tables -t nat --delete-chain ${wireguard_peer_post_chain} ${ignore_result}
+  ip6tables -w -t nat -D POSTROUTING -j ${wireguard_peer_post_chain} ${ignore_result}
+  ip6tables -w -t nat --flush ${wireguard_peer_post_chain} ${ignore_result}
+  ip6tables -w -t nat --delete-chain ${wireguard_peer_post_chain} ${ignore_result}
 
-  iptables -t nat -D POSTROUTING -j ${wireguard_peer_post_chain} ${ignore_result}
-  iptables -t nat --flush ${wireguard_peer_post_chain} ${ignore_result}
-  iptables -t nat --delete-chain ${wireguard_peer_post_chain} ${ignore_result}
+  iptables -w -t nat -D POSTROUTING -j ${wireguard_peer_post_chain} ${ignore_result}
+  iptables -w -t nat --flush ${wireguard_peer_post_chain} ${ignore_result}
+  iptables -w -t nat --delete-chain ${wireguard_peer_post_chain} ${ignore_result}
 
-  ip6tables -D INPUT -j ${wireguard_limiter} ${ignore_result}
-  ip6tables --flush ${wireguard_limiter} ${ignore_result}
-  ip6tables --delete-chain ${wireguard_limiter} ${ignore_result}
+  ip6tables -w -D INPUT -j ${wireguard_limiter} ${ignore_result}
+  ip6tables -w --flush ${wireguard_limiter} ${ignore_result}
+  ip6tables -w --delete-chain ${wireguard_limiter} ${ignore_result}
 
-  iptables -D INPUT -j ${wireguard_limiter} ${ignore_result}
-  iptables --flush ${wireguard_limiter} ${ignore_result}
-  iptables --delete-chain ${wireguard_limiter} ${ignore_result}
+  iptables -w -D INPUT -j ${wireguard_limiter} ${ignore_result}
+  iptables -w --flush ${wireguard_limiter} ${ignore_result}
+  iptables -w --delete-chain ${wireguard_limiter} ${ignore_result}
   '';
 
 
