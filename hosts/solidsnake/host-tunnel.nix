@@ -55,7 +55,7 @@ in
   #       com.docker.network.host_ipv6: fd31:bf08:57cb::9
   #       com.docker.network.host_ipv4: 10.99.99.9
   #       com.docker.network.bridge.enable_ip_masquerade: "false"
-  #       com.docker.network.driver.mtu: "1420"
+  #       com.docker.network.driver.mtu: "1380"
   #     ipam:
   #        config:
   #          - subnet: fd31:dead:cafe::/64
@@ -250,6 +250,7 @@ in
       netdevConfig = {
         Kind = "wireguard";
         Name = "wg0";
+        MTUBytes = 1380;
       };
 
       wireguardConfig = {

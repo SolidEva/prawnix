@@ -135,6 +135,7 @@ in
         netdevConfig = {
           Kind = "wireguard";
           Name = "wg0";
+          MTUBytes = 1380;
         };
 
         wireguardConfig = {
