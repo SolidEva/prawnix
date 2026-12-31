@@ -108,9 +108,9 @@
       "owner": "nixos",
       "repo": "nixpkgs",
       "branch": "nixos-26.11",
-      "revision": "d33083e70a19ddc785e800fe616d5458c4651efb",
-      "url": "https://github.com/nixos/nixpkgs/archive/d33083e70a19ddc785e800fe616d5458c4651efb.tar.gz",
-      "hash": "sha256-L+QR2/Mrnz3s/osFfYnHwhWvRuLm4gRwi0CdcWtnN8Y="
+      "revision": "02a9f7a576edafdffba565cbfd9fabf5996e88f6",
+      "url": "https://github.com/nixos/nixpkgs/archive/02a9f7a576edafdffba565cbfd9fabf5996e88f6.tar.gz",
+      "hash": "sha256-uL+VwtefSFGHFkQv2/jqwzHQB7WsnK2KZAVAA5dggV8="
     },
     "nixpkgs-mistral-firmware": {
       "type": "GitHub",
@@ -129,9 +129,9 @@
       "owner": "NixOS",
       "repo": "nixpkgs",
       "branch": "nixos-unstable",
-      "revision": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-      "url": "https://github.com/NixOS/nixpkgs/archive/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6.tar.gz",
-      "hash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE="
+      "revision": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+      "url": "https://github.com/NixOS/nixpkgs/archive/0a961f2ba865a8881a7689536f72d7a37a9b0c9b.tar.gz",
+      "hash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs="
     },
     "prawnix-secrets-decoyoctopus": {
       "type": "Git",
