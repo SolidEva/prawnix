@@ -33,6 +33,21 @@
             end
           end
         end
+
+        # restore rex workspaces
+        function rex --description 'ssh into rex and open zmx sessions in kitty, two per
+ workspace'
+           set -l names one two three four
+           set -l wss 2 2 3 3
+           for i in (seq (count $names))
+               set -l p0 (niri msg -j windows | grep -o '"id"' | count)
+               niri msg action spawn -- kitty ssh -t rex zmx a $names[$i]
+               while test (niri msg -j windows | grep -o '"id"' | count) -le $p0
+                   sleep 0.1
+               end
+               niri msg action move-column-to-workspace $wss[$i]
+           end
+         end
       '';
     shellAbbrs = {
       nef = ''ne fleeting "'';
