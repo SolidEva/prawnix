@@ -88,7 +88,7 @@ in
 
   iptables -w --new-chain ${wireguard_limiter} 2>/dev/null || true
   iptables -w -A INPUT -j ${wireguard_limiter}
-  iptables -w -A ${wireguard_limiter} -p ipv6-icmp -i wg0 -j ACCEPT
+  iptables -w -A ${wireguard_limiter} -p icmp -i wg0 -j ACCEPT
   iptables -w -A ${wireguard_limiter} -i wg0 -j DROP
   '';
 
