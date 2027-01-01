@@ -17,9 +17,9 @@
       "owner": "solidEva",
       "repo": "graphenix",
       "branch": "main",
-      "revision": "89b39ba3e73565bad103acc82752ed8f2bf2f5f6",
-      "url": "https://github.com/solidEva/graphenix/archive/89b39ba3e73565bad103acc82752ed8f2bf2f5f6.tar.gz",
-      "hash": "sha256-14luCWM0/v6kLde4waFp/92faItuWo/9rzvMTz9PdcU="
+      "revision": "d0445a5b6231b43e6dfd59e088901d7a5512dbeb",
+      "url": "https://github.com/solidEva/graphenix/archive/d0445a5b6231b43e6dfd59e088901d7a5512dbeb.tar.gz",
+      "hash": "sha256-4FwBuR4ddzHEWTrJOOwF0AceiZe3N7BvURYeL5xh8go="
     },
     "kopfrot": {
       "type": "GitHub",
