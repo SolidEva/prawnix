@@ -56,7 +56,7 @@ in
 
   swapDevices = lib.mkForce [ {
     device = "/var/lib/swapfile";
-    size = 64*1024;
+    size = 84*1024;
   } ];
 
   networking.hostName = "${hostname}"; # Define your hostname.

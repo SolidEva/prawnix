@@ -72,8 +72,8 @@ in
 
     vms = {
       localvm = {
-        cpus = 12;
-        mem = "12G";
+        cpus = 4;
+        mem = "6G";
         disk = "100G";
         homeDisk = "10G";
         persist = "full";
@@ -125,8 +125,8 @@ in
       };
 
       bigvm = {
-        cpus = 12;
-        mem = "12G";
+        cpus = 4;
+        mem = "6G";
         disk = "100G";
         homeDisk = "10G";
         persist = "full";
@@ -177,8 +177,8 @@ in
         };
       };
       mangovm = {
-        cpus = 12;
-        mem = "12G";
+        cpus = 4;
+        mem = "6G";
         disk = "100G";
         homeDisk = "10G";
         persist = "full";
