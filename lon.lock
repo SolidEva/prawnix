@@ -133,6 +133,16 @@
       "url": "https://github.com/NixOS/nixpkgs/archive/0a961f2ba865a8881a7689536f72d7a37a9b0c9b.tar.gz",
       "hash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs="
     },
+    "prawnboot": {
+      "type": "GitHub",
+      "fetchType": "tarball",
+      "owner": "solideva",
+      "repo": "prawnboot",
+      "branch": "main",
+      "revision": "d5eb9e81f9a6682711b06df30e727a6e77b088e1",
+      "url": "https://github.com/solideva/prawnboot/archive/d5eb9e81f9a6682711b06df30e727a6e77b088e1.tar.gz",
+      "hash": "sha256-or0OrMQsAptDhHlSi1tLAw9uMkEeh6Yq5F9V55ef1XA="
+    },
     "prawnix-secrets-decoyoctopus": {
       "type": "Git",
       "fetchType": "git",

@@ -30,6 +30,7 @@ in
       "${sources.prawnix-secrets-sunny}/remote-builders-optional.nix"
 
       (apple-silicon-support + /apple-silicon-support)
+      "${sources.prawnboot}/nix/modules/m1n1-stage2-signer.nix"
       ./waybar.nix
     ];
 
@@ -58,6 +59,10 @@ in
   # avd-fw is not in stable, and unstable has too many broken packages right now
   hardware.asahi.avd.enable = false;
   networking.networkmanager.wifi.backend = "iwd";
+
+  boot.m1n1Stage2Signing = {
+    enable = true;
+  };
 
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
