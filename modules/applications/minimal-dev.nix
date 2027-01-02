@@ -30,6 +30,7 @@
     # basic dev env
     cargo # rust
     docker
+    btrfs-progs
     gcc14
     python3
     ruff # linter for python
