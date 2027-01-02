@@ -52,6 +52,16 @@
       "url": "https://github.com/solideva/minnixsoda/archive/9eebcb5788c89bc165e7b1df03d1a41010cdf5a7.tar.gz",
       "hash": "sha256-LtDk574PG6gqP86CsKOr3XmP9F4h1W/SfhLdKEhHVsw="
     },
+    "nix-darwin": {
+      "type": "GitHub",
+      "fetchType": "tarball",
+      "owner": "nix-darwin",
+      "repo": "nix-darwin",
+      "branch": "master",
+      "revision": "2f904fcb274fc2a2e3b297779c995e099ec3375e",
+      "url": "https://github.com/nix-darwin/nix-darwin/archive/2f904fcb274fc2a2e3b297779c995e099ec3375e.tar.gz",
+      "hash": "sha256-A9vMSKKByiVxMSOTF5G2j41/QRfhVa3Vaa6WtvkOmMc="
+    },
     "nixos-apple-silicon": {
       "type": "GitHub",
       "fetchType": "tarball",

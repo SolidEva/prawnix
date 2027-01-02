@@ -27,6 +27,26 @@ let
       };
     };
 
+  # a lil function to create darwin configurations
+  darwin =
+    nixpkgs: configuration:
+    let
+      # lib must come from the same nixpkgs the system uses, else the
+      # nix-darwin release check fails
+      lib = (import nixpkgs { system = "aarch64-darwin"; }).lib;
+    in
+    import "${sources.nix-darwin}/eval-config.nix" {
+      inherit lib;
+      modules = [
+        configuration
+        { nixpkgs.source = lib.mkDefault nixpkgs; }
+      ];
+      specialArgs = {
+        inherit self sources user;
+      };
+    };
+
+
 in
 {
   inherit self sources;
@@ -55,5 +75,11 @@ in
     rpi-zero2 = nixos sources.nixpkgs ./hosts/rpi-zero2;
   };
 
+  # build darwin system using:
+  # $ nix-build -A darwinConfigurations.ray.system
+  # $ ./result/sw/bin/darwin-rebuild activate
+  darwinConfigurations = {
+    ray = darwin sources.nixpkgs-unstable ./hosts/ray;
+  };
 
 }
